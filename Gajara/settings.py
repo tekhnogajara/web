@@ -77,8 +77,8 @@ DATABASES = {
         'NAME': 'railway',
         'USER': 'root',
         'PASSWORD': 'piFnDGykxZabDiMMIvUJbLxfLEyVuUmY',
-        'HOST': 'localhost',
-        'PORT': '3306',
+        'HOST': 'gondola.proxy.rlwy.net',
+        'PORT': '46725',
         # 'OPTIONS': {
         #     'init_command': "SET sql_mode='STRICT_TRANS_TABLES'",
         # },
