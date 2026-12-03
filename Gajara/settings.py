@@ -74,9 +74,9 @@ TEMPLATES = [
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'gajara',
+        'NAME': 'railway',
         'USER': 'root',
-        'PASSWORD': '6423',
+        'PASSWORD': 'piFnDGykxZabDiMMIvUJbLxfLEyVuUmY',
         'HOST': 'localhost',
         'PORT': '3306',
         # 'OPTIONS': {
