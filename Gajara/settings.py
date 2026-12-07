@@ -195,6 +195,7 @@ SIMPLE_JWT = {
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "https://unathletic-prepotently-benson.ngrok-free.dev",
+    "https://web-production-732483af.up.railway.app",
 ]
 
 CORS_ALLOW_CREDENTIALS = True
@@ -205,6 +206,7 @@ CORS_ALLOW_HEADERS = list(default_headers) + [
 
 CSRF_TRUSTED_ORIGINS = [
     "http://localhost:5173",
+    "https://web-production-732483af.up.railway.app",
     "https://unathletic-prepotently-benson.ngrok-free.dev",
 ]
 
