@@ -20,7 +20,8 @@ SECRET_KEY = 'django-insecure-ryiwz(z8n-u3f=it58=&-(ytj*+7gu#dv@*2ly=%@=lb3c05x+
 DEBUG = True
 
 ALLOWED_HOSTS = ['*']
-BASE_URL = "http://127.0.0.1:8000"
+# Empty = same origin: the admin pages call /api/... on whatever host served them.
+BASE_URL = os.environ.get("BASE_URL", "")
 
 
 INSTALLED_APPS = [
