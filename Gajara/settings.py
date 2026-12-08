@@ -195,6 +195,7 @@ SIMPLE_JWT = {
 CORS_ALLOWED_ORIGINS = [
     "http://localhost:5173",
     "https://www.app.gajara.in",
+    "https://app.gajara.in",
     "https://unathletic-prepotently-benson.ngrok-free.dev",
     "https://web-production-732483af.up.railway.app",
 ]
@@ -209,6 +210,7 @@ CSRF_TRUSTED_ORIGINS = [
     "http://localhost:5173",
     "https://web-production-732483af.up.railway.app",
     "https://www.app.gajara.in",
+    "https://app.gajara.in",
     "https://unathletic-prepotently-benson.ngrok-free.dev",
 ]
 
