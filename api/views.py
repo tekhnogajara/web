@@ -3089,7 +3089,7 @@ def combined_service_api(request):
         return Response({
             "error": "Operation failed", 
             "details": str(e)
-        }, status=status.HTTP_500_INITIAL_SERVER_ERROR)
+        }, status=status.HTTP_500_INTERNAL_SERVER_ERROR)
 
 
 # @api_view(['GET', 'PUT'])                     
