@@ -21,6 +21,9 @@ from django.conf.urls.static import static
 
 urlpatterns = [
     path('admin/', admin.site.urls),
+    # API endpoints are served at the site root (app.gajara.in/<endpoint>/)
+    # and, for existing clients and the admin panel, under /api/ as well.
+    path('', include('api.urls')),
     path('api/', include('api.urls')),
     path('', include('webapp.urls')),
 ]
